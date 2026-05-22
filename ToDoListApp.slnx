@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <BuildType Name="Debug" />
+    <BuildType Name="Release" />
+  </Configurations>
+  <Project Path="ToDoListApp\ToDoListApp.csproj">
+    <Configuration Solution="Debug|Any CPU"   Project="Debug|Any CPU"   Build="true" Deploy="false" />
+    <Configuration Solution="Release|Any CPU" Project="Release|Any CPU" Build="true" Deploy="false" />
+  </Project>
+</Solution>

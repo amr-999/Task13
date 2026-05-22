@@ -1,0 +1,55 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+<section class="hero-section d-flex align-items-center justify-content-center">
+    <div class="container py-5 text-center">
+
+        <div class="hero-card mx-auto p-5 rounded-4 shadow-lg mb-5">
+            <i class="bi bi-check2-all display-1 text-success hero-icon"></i>
+            <h1 class="display-4 fw-bold mt-3 mb-3">Welcome to ToDoListApp</h1>
+            <p class="lead text-muted mb-4">
+                Organize your tasks, manage deadlines, and track your progress effortlessly.
+                Our app helps you stay productive and focused every day.
+            </p>
+            <a asp-controller="TodoItem" asp-action="Index"
+               class="btn btn-success btn-lg px-5 shadow-sm">
+                <i class="bi bi-list-task me-2"></i>View Your Tasks
+            </a>
+        </div>
+
+        <div class="row g-4 text-start">
+            <div class="col-md-4">
+                <div class="feature-card p-4 rounded-3 h-100 shadow-sm">
+                    <i class="bi bi-pencil-square fs-2 text-success mb-3 d-block"></i>
+                    <h5 class="fw-bold">Easy Task Management</h5>
+                    <p class="text-muted small mb-0">
+                        Add, edit, and delete tasks with ease using our clean interface.
+                        Full CRUD operations backed by SQL Server.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="feature-card p-4 rounded-3 h-100 shadow-sm">
+                    <i class="bi bi-alarm fs-2 text-danger mb-3 d-block"></i>
+                    <h5 class="fw-bold">Deadline Alerts</h5>
+                    <p class="text-muted small mb-0">
+                        Tasks due within 24 hours are highlighted in red so you
+                        never miss an important deadline. Filter by date instantly.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="feature-card p-4 rounded-3 h-100 shadow-sm">
+                    <i class="bi bi-paperclip fs-2 text-primary mb-3 d-block"></i>
+                    <h5 class="fw-bold">File Attachments</h5>
+                    <p class="text-muted small mb-0">
+                        Upload any file alongside a task and download it anytime.
+                        Everything in one place for maximum efficiency.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
